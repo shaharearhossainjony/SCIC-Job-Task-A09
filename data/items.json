@@ -1,0 +1,352 @@
+[
+  {
+    "id": "1",
+    "name": "iPhone 15 Pro",
+    "description": "Titanium design with A17 Pro chip and advanced camera system.",
+    "price": 999,
+    "image": "https://images.unsplash.com/photo-1696446701796-da61225697cc?w=600"
+  },
+  {
+    "id": "2",
+    "name": "Samsung S24 Ultra",
+    "description": "AI-powered smartphone with 200MP camera and built-in S Pen.",
+    "price": 1199,
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600"
+  },
+  {
+    "id": "3",
+    "name": "Google Pixel 8 Pro",
+    "description": "The most advanced Pixel yet with Google AI and best-in-class camera.",
+    "price": 999,
+    "image": "https://images.unsplash.com/photo-1696486715104-180497556f89?w=600"
+  },
+  {
+    "id": "4",
+    "name": "OnePlus 12",
+    "description": "Fast and smooth flagship with Hasselblad camera for mobile.",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1707150587289-498c0be998f8?w=600"
+  },
+  {
+    "id": "5",
+    "name": "Xiaomi 14 Ultra",
+    "description": "Leica optics and professional-grade photography in your pocket.",
+    "price": 1299,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+  },
+  {
+    "id": "6",
+    "name": "Sony Xperia 1 V",
+    "description": "Unprecedented image quality and cinematic entertainment experience.",
+    "price": 1399,
+    "image": "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=600"
+  },
+  {
+    "id": "7",
+    "name": "Nothing Phone (2)",
+    "description": "Iconic design meets premium performance and unique Glyph interface.",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1689255655416-80517724f8d9?w=600"
+  },
+  {
+    "id": "8",
+    "name": "Asus Zenfone 10",
+    "description": "Compact size, big performance with Snapdragon 8 Gen 2.",
+    "price": 699,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600"
+  },
+  {
+    "id": "9",
+    "name": "Motorola Edge 40 Pro",
+    "description": "Beautifully curved design and ultra-fast 165Hz display.",
+    "price": 750,
+    "image": "https://images.unsplash.com/photo-1556656793-062ff98782ee?w=600"
+  },
+  {
+    "id": "10",
+    "name": "Huawei P60 Pro",
+    "description": "Ultra Lighting Telephoto camera for extraordinary night shots.",
+    "price": 1100,
+    "image": "https://images.unsplash.com/photo-1546054454-aa26e2b734c7?w=600"
+  },
+  {
+    "id": "11",
+    "name": "iPhone 14 Plus",
+    "description": "Big screen, huge battery life, and powerful dual camera.",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1663499482523-1c0c1bae4ce1?w=600"
+  },
+  {
+    "id": "12",
+    "name": "Realme GT 5",
+    "description": "Miracle Glass design with 240W lightning-fast charging.",
+    "price": 550,
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600"
+  },
+  {
+    "id": "13",
+    "name": "Oppo Find X7 Ultra",
+    "description": "World's first dual-periscope camera setup for professional zooms.",
+    "price": 1050,
+    "image": "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=600"
+  },
+  {
+    "id": "14",
+    "name": "Honor Magic 6 Pro",
+    "description": "Falcon Camera system with amazing AI motion sensing.",
+    "price": 999,
+    "image": "https://images.unsplash.com/photo-1533228891704-3f5c37ad576e?w=600"
+  },
+  {
+    "id": "15",
+    "name": "Vivo X100 Pro",
+    "description": "ZEISS APO Floating Telephoto lens for stunning portraits.",
+    "price": 950,
+    "image": "https://images.unsplash.com/photo-1592890288564-76628a30a657?w=600"
+  },
+  {
+    "id": "16",
+    "name": "Asus ROG Phone 8",
+    "description": "The ultimate gaming smartphone with active cooling system.",
+    "price": 1099,
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=600"
+  },
+  {
+    "id": "17",
+    "name": "ZTE Nubia Z60 Ultra",
+    "description": "Under-display camera for a truly full-screen experience.",
+    "price": 850,
+    "image": "https://images.unsplash.com/photo-1574755393849-623942496936?w=600"
+  },
+  {
+    "id": "18",
+    "name": "iPhone 13 Mini",
+    "description": "Compact design, massive performance in the palm of your hand.",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1632661674596-df8be070a5c5?w=600"
+  },
+  {
+    "id": "19",
+    "name": "Samsung Z Fold 5",
+    "description": "The ultimate multitasking device with a massive foldable screen.",
+    "price": 1799,
+    "image": "https://images.unsplash.com/photo-1610945415295-d9baf06025a1?w=600"
+  },
+  {
+    "id": "20",
+    "name": "Samsung Z Flip 5",
+    "description": "Pocket-sized perfection with a stylish foldable design.",
+    "price": 999,
+    "image": "https://images.unsplash.com/photo-1678911820864-e2c567c655d7?w=600"
+  },
+  {
+    "id": "21",
+    "name": "OnePlus Nord 3",
+    "description": "Flagship-grade performance at a mid-range price tag.",
+    "price": 449,
+    "image": "https://images.unsplash.com/photo-1644914740340-085e6e94986b?w=600"
+  },
+  {
+    "id": "22",
+    "name": "Redmi Note 13 Pro+",
+    "description": "200MP camera and IP68 water resistance for everyone.",
+    "price": 400,
+    "image": "https://images.unsplash.com/photo-1521939094609-93aba1af40d7?w=600"
+  },
+  {
+    "id": "23",
+    "name": "Poco F5 Pro",
+    "description": "Hyper-fast processor and WQHD+ AMOLED display for gamers.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=600"
+  },
+  {
+    "id": "24",
+    "name": "iPhone SE (2022)",
+    "description": "The most affordable iPhone with the powerful A15 chip.",
+    "price": 429,
+    "image": "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=600"
+  },
+  {
+    "id": "25",
+    "name": "Nokia G42 5G",
+    "description": "Sustainable design with easy-to-repair components.",
+    "price": 250,
+    "image": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600"
+  },
+  {
+    "id": "26",
+    "name": "Fairphone 5",
+    "description": "The world's most sustainable and modular smartphone.",
+    "price": 699,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600"
+  },
+  {
+    "id": "27",
+    "name": "Black Shark 5 Pro",
+    "description": "Magnetic pop-up triggers for console-level mobile gaming.",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1550020482-1e59265110e5?w=600"
+  },
+  {
+    "id": "28",
+    "name": "Meizu 21",
+    "description": "Ultra-thin bezels and minimalist design aesthetics.",
+    "price": 600,
+    "image": "https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=600"
+  },
+  {
+    "id": "29",
+    "name": "TCL 40 NxtPaper",
+    "description": "Paper-like display that is easy on the eyes for reading.",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=600"
+  },
+  {
+    "id": "30",
+    "name": "Infinix Zero 30",
+    "description": "4K 60fps vlog camera for social media creators.",
+    "price": 350,
+    "image": "https://images.unsplash.com/photo-1551817958-d784f395ec35?w=600"
+  },
+  {
+    "id": "31",
+    "name": "Tecno Phantom X2 Pro",
+    "description": "Retractable portrait lens for unique professional photos.",
+    "price": 800,
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=600"
+  },
+  {
+    "id": "32",
+    "name": "Lenovo Legion Y70",
+    "description": "Sleek metallic body with high-performance cooling.",
+    "price": 500,
+    "image": "https://images.unsplash.com/photo-1520189123429-6a76ab978bb0?w=600"
+  },
+  {
+    "id": "33",
+    "name": "iQOO 12 Pro",
+    "description": "BMW M Motorsport inspired design and extreme speed.",
+    "price": 850,
+    "image": "https://images.unsplash.com/photo-1605142859862-978be7eba909?w=600"
+  },
+  {
+    "id": "34",
+    "name": "iPhone 15 Plus",
+    "description": "New 48MP camera and Dynamic Island on a bigger screen.",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1696446702183-cbd13d78e1e7?w=600"
+  },
+  {
+    "id": "35",
+    "name": "Cat S62 Pro",
+    "description": "The ultimate thermal imaging rugged work phone.",
+    "price": 650,
+    "image": "https://images.unsplash.com/photo-1584006682522-dc17d6c0d9ac?w=600"
+  },
+  {
+    "id": "36",
+    "name": "Ulefone Armor 24",
+    "description": "Massive 22000mAh battery and built-in camping light.",
+    "price": 450,
+    "image": "https://images.unsplash.com/photo-1544244015-0cd4b3ff3f9d?w=600"
+  },
+  {
+    "id": "37",
+    "name": "Doogee V30",
+    "description": "Dual 5G rugged phone with luxury leather finish.",
+    "price": 400,
+    "image": "https://images.unsplash.com/photo-1536846452981-118d7df40343?w=600"
+  },
+  {
+    "id": "38",
+    "name": "Gigaset GX6",
+    "description": "Made in Germany, rugged 5G smartphone for heavy duty.",
+    "price": 550,
+    "image": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbea?w=600"
+  },
+  {
+    "id": "39",
+    "name": "Google Pixel 7a",
+    "description": "The best value Pixel with the smarts of the Tensor G2.",
+    "price": 449,
+    "image": "https://images.unsplash.com/photo-1684490013606-258055620942?w=600"
+  },
+  {
+    "id": "40",
+    "name": "Sharp Aquos R8",
+    "description": "Pro-grade 1-inch sensor camera made in Japan.",
+    "price": 900,
+    "image": "https://images.unsplash.com/photo-1510878933023-e2e2e3942fb0?w=600"
+  },
+  {
+    "id": "41",
+    "name": "Kyocera DuraForce Pro 3",
+    "description": "Built for extreme environments with military-grade toughness.",
+    "price": 700,
+    "image": "https://images.unsplash.com/photo-1550020482-1e59265110e5?w=600"
+  },
+  {
+    "id": "42",
+    "name": "Panasonic Toughbook FZ-N1",
+    "description": "Handheld tablet and phone for industrial logistics.",
+    "price": 1200,
+    "image": "https://images.unsplash.com/photo-1542751110-97427bbecf20?w=600"
+  },
+  {
+    "id": "43",
+    "name": "iPhone 12",
+    "description": "Reliable performance with Super Retina XDR display.",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?w=600"
+  },
+  {
+    "id": "44",
+    "name": "Microsoft Surface Duo 2",
+    "description": "Dual-screen productivity with integrated Microsoft 365.",
+    "price": 1499,
+    "image": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600"
+  },
+  {
+    "id": "45",
+    "name": "Rakuten Hand 5G",
+    "description": "One of the world's smallest and lightest 5G smartphones.",
+    "price": 200,
+    "image": "https://images.unsplash.com/photo-1595941069915-4ebc5197c14a?w=600"
+  },
+  {
+    "id": "46",
+    "name": "Motorola Razr+ (2023)",
+    "description": "Large external screen on a classic foldable flip design.",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1678911820864-e2c567c655d7?w=600"
+  },
+  {
+    "id": "47",
+    "name": "Samsung A54 5G",
+    "description": "Galaxy flagship features at an accessible price point.",
+    "price": 350,
+    "image": "https://images.unsplash.com/photo-1610945264445-4521bd8c7da5?w=600"
+  },
+  {
+    "id": "48",
+    "name": "OnePlus Open",
+    "description": "The best foldable experience with premium multitasking.",
+    "price": 1699,
+    "image": "https://images.unsplash.com/photo-1533228891704-3f5c37ad576e?w=600"
+  },
+  {
+    "id": "49",
+    "name": "Sony Xperia 5 V",
+    "description": "Compact flagship without compromise on camera or audio.",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=600"
+  },
+  {
+    "id": "50",
+    "name": "Google Pixel Fold",
+    "description": "Google's first foldable with the best Pixel camera.",
+    "price": 1799,
+    "image": "https://images.unsplash.com/photo-1696486715104-180497556f89?w=600"
+  }
+]
